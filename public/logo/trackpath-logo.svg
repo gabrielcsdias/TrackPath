@@ -1,0 +1,31 @@
+<svg
+  width="120"
+  height="120"
+  viewBox="0 0 120 120"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Fundo -->
+  <rect
+    x="0"
+    y="0"
+    width="120"
+    height="120"
+    rx="24"
+    ry="24"
+    fill="#C7F000"
+  />
+
+  <!-- Play maior e arredondado -->
+  <path
+    d="
+      M42 32
+      Q42 28 46 30
+      L90 56
+      Q94 60 90 64
+      L46 90
+      Q42 92 42 88
+      Z
+    "
+    fill="#000"
+  />
+</svg>

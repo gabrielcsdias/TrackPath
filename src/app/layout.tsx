@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from 'next/font/local'
 import "./globals.css";
+import { Header } from "@/components/header/Header";
 
 const neueHaasGrotesk = localFont({
   src: [
@@ -38,6 +39,7 @@ export default function RootLayout({
       <body
         className={`${neueHaasGrotesk.variable} antialiased`}
       >
+        <Header />
         {children}
       </body>
     </html>

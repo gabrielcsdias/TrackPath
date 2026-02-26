@@ -7,6 +7,8 @@
   --foreground: #ffffff;
   --foreground-secondary: #a0aec0;
 
+  --border: #3a3a3a;
+
   --primary: #d2f865;
 }
 
@@ -18,6 +20,9 @@
   /* Foregrounds */
   --color-foreground: var(--foreground);
   --color-foreground-secondary: var(--foreground-secondary);
+
+  /* Border */
+  --color-border: var(--border);
 
   /* Brand */
   --color-primary: var(--primary);
@@ -34,6 +39,8 @@
 
     --foreground: #ffffff;
     --foreground-secondary: #a0aec0;
+
+    --border: #3a3a3a;
 
     --primary: #d2f865;
   }

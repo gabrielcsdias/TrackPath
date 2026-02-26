@@ -10,9 +10,9 @@
     y="0"
     width="120"
     height="120"
-    rx="24"
-    ry="24"
-    fill="#C7F000"
+    rx="40"
+    ry="40"
+    fill="#d2f865"
   />
 
   <!-- Play maior e arredondado -->
